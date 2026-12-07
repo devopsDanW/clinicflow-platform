@@ -1,0 +1,8 @@
+vpc_cidr            = "10.10.0.0/16"
+availability_zones  = ["ap-southeast-2a", "ap-southeast-2b"]
+public_subnet_cidrs = ["10.10.0.0/24", "10.10.1.0/24"]
+web_subnet_cidrs    = ["10.10.10.0/24", "10.10.11.0/24"]
+app_subnet_cidrs    = ["10.10.20.0/24", "10.10.21.0/24"]
+data_subnet_cidrs   = ["10.10.30.0/24", "10.10.31.0/24"]
+nat_gateway_count   = 1
+enable_interface_endpoints = false
